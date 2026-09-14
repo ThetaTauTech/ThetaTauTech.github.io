@@ -111,10 +111,10 @@
         "position": "",
         "eboard": "",
         "email": "prisha0922@gmail.con",
-        "resume": "",
+        "resume": "./Resumes/Delta Beta/prisha_malhotra_resume.pdf",
         "image": "",
         "credit": "",
-        "linkedin": ""
+        "linkedin": "www.linkedin.com/in/prisha-malhotra-ab798130b/"
       }
       ,
       {
@@ -211,7 +211,7 @@
         "resume": "",
         "image": "",
         "credit": "",
-        "linkedin": ""
+        "linkedin": "www.linkedin.com/in/chris-aboujaoude-sj/"
       },
       {
         "name": "Eric Costa",
@@ -230,7 +230,7 @@
         "position": "Recruitment",
         "eboard": "Marshal",
         "email": "Malaylah05@gmail.com",
-        "resume": "",
+        "resume": "./Resumes/Gamma Beta/malayla_harding_resume.pdf",
         "image": "",
         "credit": "",
         "linkedin": "https://www.linkedin.com/in/malayla-harding-88a4a2286/"
@@ -244,7 +244,7 @@
         "resume": "",
         "image": "",
         "credit": "",
-        "linkedin": ""
+        "linkedin": "www.linkedin.com/in/andrew-levin-0ba63a35a/"
       },
       {
         "name": "Aidan Madonna",
@@ -331,10 +331,10 @@
         "position": "",
         "eboard": "",
         "email": "masonfoster006@gmail.com",
-        "resume": "",
+        "resume": "./Resumes/Omega/mason_foster_resume.pdf",
         "image": "",
         "credit": "",
-        "linkedin": ""
+        "linkedin": "www.linkedin.com/in/mason-foster-220a55356/"
       },
       {
         "name": "Kaito Fukuda",
@@ -354,7 +354,7 @@
         "eboard": "Treasurer",
         "email": "Kaihart.sb@gmail.com",
         "resume": "",
-        "image": "",
+        "image": "./Images/Omega/kai_hart.jpeg",
         "credit": "",
         "linkedin": ""
       },
@@ -438,26 +438,15 @@
     ],
     "Psi": [
       {
-        "name": "Hailey-Rae Galan",
-        "major": "Mechanical Engineering",
-        "position": "",
-        "eboard": "",
-        "email": "haileyrae19@gmail.com",
-        "resume": "",
-        "image": "",
-        "credit": "",
-        "linkedin": ""
-      },
-      {
         "name": "Daniel Levi",
         "major": "Industrial Engineering",
         "position": "",
         "eboard": "",
         "email": "danielaaronlevi@gmail.com",
-        "resume": "",
+        "resume": "./Resumes/Psi/daniel_levi_resume.pdf",
         "image": "",
         "credit": "",
-        "linkedin": ""
+        "linkedin": "www.linkedin.com/in/daniel-levi27/"
       }
     ],
     "Chi": [
@@ -491,17 +480,6 @@
         "email": "jasmarievalencia@gmail.com",
         "resume": "./Resumes/Chi/jasmine_valencia_resume.pdf",
         "image": "./Images/Chi/jasmine_valencia.jpeg",
-        "credit": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Arkash Wijekularatne",
-        "major": "Mechanical Engineering",
-        "position": "",
-        "eboard": "",
-        "email": "awijekularatne@nevada.unr.edu",
-        "resume": "",
-        "image": "",
         "credit": "",
         "linkedin": ""
       }
